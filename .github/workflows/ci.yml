@@ -1,0 +1,65 @@
+name: CI & Deploy Portfolio
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  pages: write
+  id-token: write
+  contents: read
+
+jobs:
+  lint:
+    uses: DontKwo/ai-dev-tools/.github/workflows/reusable-lint.yml@main
+
+  verify-and-deploy:
+    name: Build, Verify & Deploy Portfolio
+    needs: [lint]
+    runs-on: ubuntu-latest
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build Astryx frontend
+        working-directory: ui
+        run: |
+          npm ci
+          npm run build
+
+      - name: Set up Python & uv
+        uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install Playwright Chromium
+        run: uv run --no-project --with playwright playwright install chromium
+
+      - name: Run Playwright checks
+        run: uv run --no-project --with pytest --with playwright pytest tests/test_portfolio_site.py -v
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ui/dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

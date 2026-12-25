@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.lint_cache.json
+lint_report*.txt
+dist/
+ui/node_modules/
+ui/dist/
+dist-pages/

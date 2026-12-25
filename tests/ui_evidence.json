@@ -1,0 +1,117 @@
+{
+  "run_id": "playwright-1798201167",
+  "framework": "web",
+  "commit": "head",
+  "interactions": [
+    {
+      "control_id": "header.theme_toggle",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/test_portfolio_site.py::test_portfolio_viewports_themes_and_filters",
+      "sequence_number": 1,
+      "screen_state_id": "portfolio",
+      "source_hash": "a71f930b0997db4f"
+    },
+    {
+      "control_id": "filter.productivity",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/test_portfolio_site.py::test_portfolio_viewports_themes_and_filters",
+      "sequence_number": 2,
+      "screen_state_id": "portfolio",
+      "source_hash": "2074f0b0d9fdaf53"
+    },
+    {
+      "control_id": "filter.engineering",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/test_portfolio_site.py::test_portfolio_viewports_themes_and_filters",
+      "sequence_number": 3,
+      "screen_state_id": "portfolio",
+      "source_hash": "16fa72ad92c1ce4c"
+    },
+    {
+      "control_id": "filter.learning",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/test_portfolio_site.py::test_portfolio_viewports_themes_and_filters",
+      "sequence_number": 4,
+      "screen_state_id": "portfolio",
+      "source_hash": "4c8c17c89254e292"
+    },
+    {
+      "control_id": "filter.system",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/test_portfolio_site.py::test_portfolio_viewports_themes_and_filters",
+      "sequence_number": 5,
+      "screen_state_id": "portfolio",
+      "source_hash": "0b4118be35aa332a"
+    },
+    {
+      "control_id": "filter.all",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/test_portfolio_site.py::test_portfolio_viewports_themes_and_filters",
+      "sequence_number": 6,
+      "screen_state_id": "portfolio",
+      "source_hash": "4babba63decab8dd"
+    },
+    {
+      "control_id": "filter.search",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/test_portfolio_site.py::test_portfolio_viewports_themes_and_filters",
+      "sequence_number": 7,
+      "screen_state_id": "portfolio",
+      "source_hash": "470af012bf5afd8e"
+    },
+    {
+      "control_id": "app.demo_link",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/test_portfolio_site.py::test_portfolio_viewports_themes_and_filters",
+      "sequence_number": 8,
+      "screen_state_id": "portfolio",
+      "source_hash": "30d6fe7bdc2f212a"
+    },
+    {
+      "control_id": "app.release_link",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/test_portfolio_site.py::test_portfolio_viewports_themes_and_filters",
+      "sequence_number": 9,
+      "screen_state_id": "portfolio",
+      "source_hash": "d4aa94a3cd544e99"
+    },
+    {
+      "control_id": "app.source_link",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/test_portfolio_site.py::test_portfolio_viewports_themes_and_filters",
+      "sequence_number": 10,
+      "screen_state_id": "portfolio",
+      "source_hash": "ca1bfac02f0efc6d"
+    },
+    {
+      "control_id": "footer.github_link",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/test_portfolio_site.py::test_portfolio_viewports_themes_and_filters",
+      "sequence_number": 11,
+      "screen_state_id": "portfolio",
+      "source_hash": "a49b4b8828a87346"
+    }
+  ]
+}

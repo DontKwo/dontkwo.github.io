@@ -1,0 +1,15 @@
+[project]
+frameworks = ["web"]
+id_pattern = "^[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)+$"
+
+[tests]
+evidence = "tests/ui_evidence.json"
+
+[waivers]
+"confirm.cancel" = "No destructive confirmation modals in static directory portal"
+"confirm.accept" = "No destructive confirmation modals in static directory portal"
+"dialog.close" = "No modal dialogs in static directory portal"
+"more.toggle" = "Single category chip strip needs no disclosure overflow menu"
+"numeric.input" = "Portfolio index has no numeric fields"
+"dropzone.file_input" = "Portfolio index has no file uploads"
+"main.toggle_theme" = "Portal binds header.theme_toggle directly"
