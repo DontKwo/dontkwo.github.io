@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.lint_cache.json
+.ai_context_index.sqlite*
+.triage/
+.ai_checkpoints/
+.pi/
+lint_report*.txt
+dist/
+ui/node_modules/
+ui/dist/
+dist-pages/
